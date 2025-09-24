@@ -1,0 +1,5 @@
+.vscode
+.env
+.env.backup
+/cmd/api/terraloom-core-api
+/cmd/api/.env
